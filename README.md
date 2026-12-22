@@ -131,4 +131,4 @@ nihongoflow/
 
 ## License
 
-MIT © NihongoFlow
+MITNC-1.0 © NihongoFlow — see [LICENSE](LICENSE).
